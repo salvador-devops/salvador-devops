@@ -5,7 +5,7 @@ export const R = (x, y, w, h, f, e = '') => `<rect x="${+(+x).toFixed(1)}" y="${
 const letras = JSON.parse(readFileSync(new URL('recursos/letras.json', import.meta.url)));
 
 export class Lienzo {
-  constructor(w, h, fondo, titulo) { Object.assign(this, { L: letras, w, h, titulo, usadas: new Map(), css: '', defs: '', out: [R(0, 0, w, h, fondo)] }); }
+  constructor(w, h, fondo, titulo) { Object.assign(this, { L: letras, w, h, titulo, usadas: new Map(), css: '', defs: '', out: fondo ? [R(0, 0, w, h, fondo, 'rx="6"')] : [] }); }
   add(...s) { this.out.push(...s); return this; }
   mide(t, tam, f = 'r', tr = 0) { const F = this.L[f], c = [...t]; return c.reduce((a, l, i) => a + (F.g[l] ?? F.g['?'])[0] + (F.k[l + c[i + 1]] ?? 0) + tr, 0) * tam / 1000; }
   // Texto como trazos: se ve igual en cualquier equipo, sin fuentes externas.
@@ -30,8 +30,6 @@ export class Lienzo {
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${this.w} ${this.h}" width="${this.w}" height="${this.h}" preserveAspectRatio="none" role="img" aria-label="${esc(this.titulo)}"><title>${esc(this.titulo)}</title>${this.css ? `<style>${this.css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>` : ''}<defs>${this.defs}${defs}</defs>\n${this.out.join('\n')}\n</svg>\n`;
   }
 }
-export const alt = (L) => esc(L.titulo);
-
 // Cada línea es rama y raíz a la vez: sube del suelo como raíz de mangle y cae como rama de sauce.
 export function arbol(L, { cx, y0, k, suelo, color, grosor = 1.4, estira = 0, espera = 0 }) {
   const Y = (v) => +(y0 + v * k).toFixed(1), n = 12; let d = '';
@@ -44,7 +42,7 @@ export function arbol(L, { cx, y0, k, suelo, color, grosor = 1.4, estira = 0, es
   L.add(`<g fill="none" stroke="${color}" stroke-width="${grosor}">${d}</g>`);
 }
 
-const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const MES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 // Los cuadritos de GitHub: una columna por semana, un cuadro por día, con los mismos cinco niveles.
 // y es la parte de arriba de los cuadros; los meses van encima. Devuelve dónde quedó el día de hoy.
 export function cuadritos(L, dias, { x, y, w, cuantas, colores, texto, tam = 16 }) {
@@ -65,21 +63,4 @@ export function cuentas(dias) {
   if (i >= 0 && !dias[i][1]) i--; // el día de hoy todavía puede sumar
   while (i >= 0 && dias[i][1]) { racha++; i--; }
   return { total: dias.reduce((a, d) => a + d[1], 0), racha };
-}
-export const frase = (r) => [`${r.total === 1 ? 'contribución' : 'contribuciones'}`, 'en el último año', `${r.racha === 1 ? 'día' : 'días'}`, `${r.racha === 1 ? 'seguido' : 'seguidos'}`];
-export const titulos = (C) => ({
-  persona: `${C.nombre}. ${C.puesto}. ${C.resumen}`,
-  principal: `${C.principal.nombre}. ${C.principal.rol}. ${C.principal.texto} Tecnologías: ${C.principal.hecho}.`,
-  empresa: `${C.empresa.renglones.join(' ')}. ${C.empresa.estado}. ${C.empresa.giro}. ${C.empresa.texto}`,
-  stack: 'Tecnologías. ' + C.stack.map(([a, b]) => `${a}: ${b}`).join('. ') + '.',
-  actividad: 'Mi actividad en GitHub durante el último año. Se actualiza todos los días.',
-});
-// Los dos enlaces del pie, uno a la izquierda y otro a la derecha.
-export function pie(C, m, { fondo, texto, raya, linea, margen, f = 'm', arriba = true }) {
-  return C.enlaces.map(([a, , largo, corto], i) => {
-    const W = m ? 210 : 420, H = m ? 76 : 88, t = m ? corto : largo, tam = m ? 19 : 22, L = new Lienzo(W, H, fondo, largo), w = L.mide(t, tam, f), x = i ? W - margen - w : margen, y = m ? 42 : 52;
-    if (arriba) L.add(R(i ? 0 : margen, 0, W - margen, 1, linea));
-    L.texto(t, x, y, tam, texto, { f }).add(R(x, y + 7, w, 1.5, raya));
-    return ['enlace-' + a, L];
-  });
 }

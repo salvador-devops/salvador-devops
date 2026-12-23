@@ -1,4 +1,71 @@
-<p>
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil-movil.svg"><img src="./assets/perfil.svg" width="100%" align="top" alt="Salvador. Desarrollador full stack. Arquitectura, desarrollo y despliegue de aplicaciones web con TypeScript, React y PostgreSQL. Nessi App. Proyecto principal. Aplicación web progresiva con almacenamiento en la nube, panel de administración y notificaciones push programadas desde la base de datos. Tecnologías: React, Edge Functions, pg_cron. Sauce &amp; Mangle. Empresa en proyecto. Software a la medida. Análisis, desarrollo e integración de sistemas según los procesos de cada cliente. Tecnologías. Lenguajes: TypeScript, JavaScript, SQL. Frontend: React, Next.js, Tailwind CSS, Phaser. Backend: Supabase, Edge Functions, Web Push. Datos: PostgreSQL, Prisma, pg_cron. Herramientas: Git, Vite, Vercel. Mi actividad en GitHub durante el último año. Se actualiza todos los días."></picture>
-<a href="mailto:salvadorromeroa09@gmail.com"><picture><source media="(max-width: 600px)" srcset="./assets/enlace-correo-movil.svg"><img src="./assets/enlace-correo.svg" width="50%" align="top" alt="salvadorromeroa09@gmail.com"></picture></a><a href="https://github.com/salvador-devops?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/enlace-repos-movil.svg"><img src="./assets/enlace-repos.svg" width="50%" align="top" alt="Repositorios"></picture></a>
+<img src="./assets/banner.svg" width="100%" alt="Salvador">
+
+<h1 align="center">Hi, I'm Salvador</h1>
+
+<h3 align="center">Full-stack developer</h3>
+
+<p align="center"><img src="./assets/typing.svg" alt="End-to-end web applications. TypeScript, React and PostgreSQL. Custom software."></p>
+
+<h2 align="center">About me</h2>
+
+I build complete web applications with **TypeScript, React and PostgreSQL**, covering the full cycle: data modeling, server logic, interface and deployment.
+
+I'm currently working on **Nessi App**, my main project, and preparing to launch **Sauce & Mangle**, my custom software company.
+
+<h2 align="center">Nessi App</h2>
+
+A progressive web app with cloud storage, an admin panel and push notifications scheduled from the database.
+
+- **Frontend:** React and Vite, installable on mobile as a PWA
+- **Backend:** Supabase with Edge Functions on Deno
+- **Notifications:** Web Push with VAPID keys, scheduled with `pg_cron`
+
+<h2 align="center">Sauce & Mangle</h2>
+
+<img src="./assets/sauce-and-mangle.svg" align="right" width="36%" alt="A tree with willow branches and mangrove roots">
+
+**Custom software.** Company in the making.
+
+Analysis, development and integration of systems built around each client's processes.
+
+- Web applications and admin panels
+- Databases and process automation
+- Integration with the client's existing systems
+
+Have a project in mind? [Get in touch](mailto:salvadorromeroa09@gmail.com).
+
+<br clear="both">
+
+<h2 align="center">Tech stack</h2>
+
+<p align="center">
+  <img src="./assets/badge-typescript.svg" alt="TypeScript">
+  <img src="./assets/badge-javascript.svg" alt="JavaScript">
+  <img src="./assets/badge-sql.svg" alt="SQL">
+  <br>
+  <img src="./assets/badge-react.svg" alt="React">
+  <img src="./assets/badge-nextjs.svg" alt="Next.js">
+  <img src="./assets/badge-tailwind.svg" alt="Tailwind CSS">
+  <img src="./assets/badge-phaser.svg" alt="Phaser">
+  <br>
+  <img src="./assets/badge-supabase.svg" alt="Supabase">
+  <img src="./assets/badge-edge-functions.svg" alt="Edge Functions">
+  <img src="./assets/badge-web-push.svg" alt="Web Push">
+  <img src="./assets/badge-postgresql.svg" alt="PostgreSQL">
+  <img src="./assets/badge-prisma.svg" alt="Prisma">
+  <br>
+  <img src="./assets/badge-git.svg" alt="Git">
+  <img src="./assets/badge-vite.svg" alt="Vite">
+  <img src="./assets/badge-vercel.svg" alt="Vercel">
+</p>
+
+<h2 align="center">Activity</h2>
+
+<picture><source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg"><img src="./assets/activity.svg" width="100%" alt="My GitHub contributions over the last year, updated daily."></picture>
+
+<h2 align="center">Contact</h2>
+
+<p align="center">
+  <a href="mailto:salvadorromeroa09@gmail.com"><img src="./assets/badge-email.svg" alt="Email"></a>
+  <a href="https://github.com/salvador-devops?tab=repositories"><img src="./assets/badge-repositories.svg" alt="Repositories"></a>
 </p>

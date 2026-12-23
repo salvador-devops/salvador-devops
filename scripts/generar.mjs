@@ -1,9 +1,9 @@
-// Dibuja tu perfil y escribe el README. Sin dependencias: node scripts/generar.mjs
+// Dibuja las piezas del perfil. Sin dependencias: node scripts/generar.mjs
 // Con GITHUB_TOKEN en el entorno, primero actualiza tus contribuciones reales.
 import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'node:fs';
 import * as C from './contenido.mjs';
-import { alt, cuentas } from './lienzo.mjs';
-import dibuja from './linea.mjs';
+import { cuentas } from './lienzo.mjs';
+import { piezas } from './piezas.mjs';
 
 const raiz = new URL('../', import.meta.url);
 
@@ -20,16 +20,9 @@ async function contribuciones() {
   return dias;
 }
 
-const dias = await contribuciones(), compu = dibuja(C, dias, false), movil = dibuja(C, dias, true);
+const dias = await contribuciones();
 const assets = new URL('assets/', raiz);
 mkdirSync(assets, { recursive: true });
 for (const f of readdirSync(assets)) if (f.endsWith('.svg')) rmSync(new URL(f, assets));
-for (const [n, L] of compu) writeFileSync(new URL(n + '.svg', assets), L.svg());
-for (const [n, L] of movil) writeFileSync(new URL(n + '-movil.svg', assets), L.svg());
-
-const pic = (n, L, w) => `<picture><source media="(max-width: 600px)" srcset="./assets/${n}-movil.svg"><img src="./assets/${n}.svg" width="${w}" align="top" alt="${alt(L)}"></picture>`;
-const url = Object.fromEntries(C.enlaces.map(([a, u]) => ['enlace-' + a, u]));
-const piezas = compu.filter(([n]) => !url[n]).map(([n, L]) => pic(n, L, '100%')).join('\n');
-const enlaces = compu.filter(([n]) => url[n]).map(([n, L]) => `<a href="${url[n]}">${pic(n, L, '50%')}</a>`).join('');
-writeFileSync(new URL('README.md', raiz), `<p>\n${piezas}\n${enlaces}\n</p>\n`);
+for (const [n, L] of piezas(C, dias)) writeFileSync(new URL(n + '.svg', assets), L.svg());
 console.log('Listo:', cuentas(dias));
