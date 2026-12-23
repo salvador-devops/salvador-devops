@@ -8,9 +8,11 @@
 
 <h2 align="center">About me</h2>
 
-I build complete web applications with **TypeScript, React and PostgreSQL**, covering the full cycle: data modeling, server logic, interface and deployment.
+I'm a full-stack developer and I work from the root up: first I understand the process, then I design the data model and business rules, and finally I build the interface.
 
-I'm currently working on **Nessi App**, my main project, and preparing to launch **Sauce & Mangle**, my custom software company.
+I care about what you don't see on screen: consistent data, repetitive tasks that run on their own, and systems that can be maintained and grow without being rebuilt.
+
+I'm bringing that same approach to **Sauce & Mangle**, the custom software company I'm founding. The idea is simple: the system adapts to the client's operation, not the other way around.
 
 <h2 align="center">Nessi App</h2>
 
