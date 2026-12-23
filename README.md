@@ -39,24 +39,24 @@ Have a project in mind? [Get in touch](mailto:salvadorromeroa09@gmail.com).
 <h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="./assets/badge-typescript.svg" alt="TypeScript">
-  <img src="./assets/badge-javascript.svg" alt="JavaScript">
-  <img src="./assets/badge-sql.svg" alt="SQL">
+  <img src="./assets/badge-typescript.svg" height="28" alt="TypeScript">
+  <img src="./assets/badge-javascript.svg" height="28" alt="JavaScript">
+  <img src="./assets/badge-sql.svg" height="28" alt="SQL">
   <br>
-  <img src="./assets/badge-react.svg" alt="React">
-  <img src="./assets/badge-nextjs.svg" alt="Next.js">
-  <img src="./assets/badge-tailwind.svg" alt="Tailwind CSS">
-  <img src="./assets/badge-phaser.svg" alt="Phaser">
+  <img src="./assets/badge-react.svg" height="28" alt="React">
+  <img src="./assets/badge-nextjs.svg" height="28" alt="Next.js">
+  <img src="./assets/badge-tailwind.svg" height="28" alt="Tailwind CSS">
+  <img src="./assets/badge-phaser.svg" height="28" alt="Phaser">
   <br>
-  <img src="./assets/badge-supabase.svg" alt="Supabase">
-  <img src="./assets/badge-edge-functions.svg" alt="Edge Functions">
-  <img src="./assets/badge-web-push.svg" alt="Web Push">
-  <img src="./assets/badge-postgresql.svg" alt="PostgreSQL">
-  <img src="./assets/badge-prisma.svg" alt="Prisma">
+  <img src="./assets/badge-supabase.svg" height="28" alt="Supabase">
+  <img src="./assets/badge-edge-functions.svg" height="28" alt="Edge Functions">
+  <img src="./assets/badge-web-push.svg" height="28" alt="Web Push">
+  <img src="./assets/badge-postgresql.svg" height="28" alt="PostgreSQL">
+  <img src="./assets/badge-prisma.svg" height="28" alt="Prisma">
   <br>
-  <img src="./assets/badge-git.svg" alt="Git">
-  <img src="./assets/badge-vite.svg" alt="Vite">
-  <img src="./assets/badge-vercel.svg" alt="Vercel">
+  <img src="./assets/badge-git.svg" height="28" alt="Git">
+  <img src="./assets/badge-vite.svg" height="28" alt="Vite">
+  <img src="./assets/badge-vercel.svg" height="28" alt="Vercel">
 </p>
 
 <h2 align="center">Activity</h2>
